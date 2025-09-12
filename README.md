@@ -28,11 +28,3 @@ The dataset includes:
 
 📌 *Dataset source:* [Autism Screening Dataset (Kaggle/UCI)](https://www.kaggle.com/fabdelja/autism-screening-on-children)
 
----
-
-## 🚀 How to Run
-
-1. **Clone the repository**:
-   ```bash
-   git clone https://github.com/your-username/autism-prediction-ml.git
-   cd autism-prediction-ml
